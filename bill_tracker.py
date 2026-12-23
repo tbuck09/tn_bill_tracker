@@ -118,6 +118,7 @@ class BillTracker:
 
     def _update_state(self, new_state: str) -> None:
         print("Update!")
+        print(f"\tSee changes at {self.url}")
 
         with open(self.current_filepath, "w") as file:
             file.write(new_state)
